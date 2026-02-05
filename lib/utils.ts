@@ -12,6 +12,9 @@ export function formatPrice(price: number): string {
   }).format(price)
 }
 
+// Alias for formatPrice
+export const formatCurrency = formatPrice
+
 export function formatDate(date: string): string {
   return new Date(date).toLocaleDateString("en-US", {
     year: "numeric",

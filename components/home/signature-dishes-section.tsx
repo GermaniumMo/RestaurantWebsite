@@ -3,22 +3,22 @@ import { formatPrice } from "@/lib/utils"
 
 const signatureDishes = [
   {
-    name: "Grilled Sea Bass",
-    description: "Fresh Mediterranean sea bass with herbs and lemon butter sauce",
+    name: "Grilled Salmon",
+    description: "Fresh Atlantic salmon with asparagus and lemon butter sauce",
     price: 42,
-    image: "/images/pan-seared-scallops.png",
+    image: "/images/dishes/grilled-salmon.jpg",
   },
   {
     name: "Prime Ribeye Steak",
-    description: "28-day aged beef with roasted vegetables and red wine jus",
+    description: "28-day aged beef with roasted potatoes and herb butter",
     price: 56,
-    image: "/images/-prime-ribeye-steak----28-day-aged-beef-with-roast.png",
+    image: "/images/dishes/ribeye-steak.jpg",
   },
   {
-    name: "Chocolate Symphony",
-    description: "Dark chocolate mousse with berry compote and gold leaf",
-    price: 18,
-    image: "/images/-chocolate-symphony----dark-chocolate-mousse-with-.png",
+    name: "Pasta Carbonara",
+    description: "Creamy pasta with pancetta, parmesan and fresh black pepper",
+    price: 24,
+    image: "/images/dishes/pasta-carbonara.jpg",
   },
 ]
 

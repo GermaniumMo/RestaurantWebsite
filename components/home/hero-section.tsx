@@ -4,7 +4,7 @@ export function HeroSection() {
   return (
     <section className="relative w-full h-screen">
       <Image
-        src="/images/home/Home.png"
+        src="/images/hero-bg.jpg"
         alt="Savoria Restaurant Interior"
         fill
         className="object-cover"
